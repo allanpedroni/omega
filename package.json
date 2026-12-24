@@ -107,7 +107,7 @@
     "@future-agi/omega-realtime-room-provider": "workspace:@omega/realtime-room-provider@*",
     "@future-agi/omega-robotics-ros2-provider": "workspace:@omega/robotics-ros2-provider@*",
     "@livekit/rtc-node": "1.1.0",
-    "@modelcontextprotocol/sdk": "1.32.1",
+    "@modelcontextprotocol/sdk": "1.32.3",
     "@modelcontextprotocol/server-everything": "2026.8.31",
     "@modelcontextprotocol/server-filesystem": "2026.8.31",
     "@omega/agent-harness": "workspace:*",
@@ -124,7 +124,7 @@
     "@xterm/addon-unicode11": "0.8.0",
     "@xterm/headless": "5.5.0",
     "typescript": "^5.8.3",
-    "vitest": "^3.2.7",
+    "vitest": "^4.1.11",
     "zod": "4.6.7"
   },
   "pnpm": {
