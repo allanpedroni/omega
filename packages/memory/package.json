@@ -132,7 +132,7 @@
     "test": "vitest run"
   },
   "devDependencies": {
-    "vitest": "^3.2.7"
+    "vitest": "^4.1.11"
   },
   "engines": {
     "node": ">=22.18.0"
